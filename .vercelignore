@@ -1,0 +1,10 @@
+# Never upload local secrets, git metadata, or test suites to Vercel
+.env
+.env.*
+.git
+.vercel
+node_modules
+dist
+src/test
+src/App.test.tsx
+*.log

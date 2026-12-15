@@ -1,0 +1,81 @@
+/* Aurora Learn — Design Tokens (Phase 01)
+   Dark Mode: Background #0B1020, Surface #151B30, Primary #7C3AED, Cyan #22D3EE, Pink #EC4899, Gold #FBBF24
+   Light Mode: Background #F8FAFC, Lavender #DDD6FE, Sky Blue #BAE6FE, Mint #BBF7D0, Pink #FBCFE8
+*/
+
+:root {
+  /* Light Mode Palette */
+  --aurora-bg: #F8FAFC;
+  --aurora-surface: #FFFFFF;
+  --aurora-surface-muted: #F1F5F9;
+  --aurora-glass: rgba(255, 255, 255, 0.72);
+  --aurora-glass-strong: rgba(255, 255, 255, 0.88);
+  --aurora-border: rgba(15, 23, 42, 0.09);
+  --aurora-border-strong: rgba(124, 58, 237, 0.25);
+
+  --aurora-text: #0F172A;
+  --aurora-text-secondary: #334155;
+  --aurora-text-muted: #475569;
+
+  /* Light Mode Pastel Accents */
+  --aurora-lavender: #DDD6FE;
+  --aurora-sky: #BAE6FE;
+  --aurora-mint: #BBF7D0;
+  --aurora-pastel-pink: #FBCFE8;
+
+  /* Core Brand Accents (High-contrast tuned for light backgrounds) */
+  --aurora-primary: #7C3AED;
+  --aurora-primary-ink: #5B21B6;
+  --aurora-cyan: #0891B2;
+  --aurora-cyan-bright: #22D3EE;
+  --aurora-pink: #DB2777;
+  --aurora-pink-bright: #EC4899;
+  --aurora-gold: #D97706;
+  --aurora-gold-bright: #FBBF24;
+
+  --aurora-shadow:
+    0 12px 36px -12px rgba(15, 23, 42, 0.1),
+    0 2px 10px -2px rgba(124, 58, 237, 0.06);
+  --aurora-glow: 0 0 32px rgba(124, 58, 237, 0.14);
+
+  /* Typography */
+  --font-display: 'Space Grotesk', 'Noto Sans Sinhala', system-ui, sans-serif;
+  --font-sans: 'Plus Jakarta Sans', 'Noto Sans Sinhala', system-ui, sans-serif;
+  --font-sinhala: 'Noto Sans Sinhala', 'Plus Jakarta Sans', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Radii & Spacing */
+  --radius-glass: 1.25rem;
+  --radius-bento: 1.5rem;
+  --radius-pill: 9999px;
+}
+
+.dark {
+  /* Dark Mode Palette */
+  --aurora-bg: #0B1020;
+  --aurora-surface: #151B30;
+  --aurora-surface-muted: #1B233D;
+  --aurora-glass: rgba(21, 27, 48, 0.68);
+  --aurora-glass-strong: rgba(21, 27, 48, 0.86);
+  --aurora-border: rgba(255, 255, 255, 0.1);
+  --aurora-border-strong: rgba(34, 211, 238, 0.28);
+
+  --aurora-text: #F8FAFC;
+  --aurora-text-secondary: #CBD5E1;
+  --aurora-text-muted: #94A3B8;
+
+  /* Brand Accents */
+  --aurora-primary: #7C3AED;
+  --aurora-primary-ink: #C4B5FD;
+  --aurora-cyan: #22D3EE;
+  --aurora-cyan-bright: #22D3EE;
+  --aurora-pink: #EC4899;
+  --aurora-pink-bright: #EC4899;
+  --aurora-gold: #FBBF24;
+  --aurora-gold-bright: #FBBF24;
+
+  --aurora-shadow:
+    0 20px 50px -16px rgba(0, 0, 0, 0.65),
+    0 4px 16px -4px rgba(124, 58, 237, 0.18);
+  --aurora-glow: 0 0 40px rgba(124, 58, 237, 0.25);
+}
